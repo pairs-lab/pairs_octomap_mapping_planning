@@ -5,7 +5,7 @@ rename-port of the CTU-MRS `mrs_octomap_mapping_planning`. It aggregates the
 PAIRS octomap server / tools / planner / subt-planning-lib packages.
 
 Component repositories are managed via `ros_packages/.gitman.yml`
-(`gitman install`), pointing at `github.com/pairs-lab/pairs_*` on the `ros1` branch.
+(`gitman install`), pointing at `github.com/pairs-lab/pairs_*` on the `ros2` branch.
 
 ## Branches
 - `ros1` — ROS 1 Noetic (catkin)

@@ -1,19 +1,8 @@
 location: .gitman
 sources:
-  - repo: https://github.com/pairs-lab/pairs_octomap_tools
-    name: pairs_octomap_tools
-    rev: ros1
-    type: git
-    sparse_paths:
-      -
-    links:
-      - source: ''
-        target: pairs_octomap_tools
-    scripts:
-      - git submodule update --init --recursive
   - repo: https://github.com/pairs-lab/pairs_octomap_server
     name: pairs_octomap_server
-    rev: ros1
+    rev: ros2
     type: git
     sparse_paths:
       -
@@ -24,7 +13,7 @@ sources:
       - git submodule update --init --recursive
   - repo: https://github.com/pairs-lab/pairs_octomap_planner
     name: pairs_octomap_planner
-    rev: ros1
+    rev: ros2
     type: git
     sparse_paths:
       -
@@ -35,7 +24,7 @@ sources:
       - git submodule update --init --recursive
   - repo: https://github.com/pairs-lab/pairs_subt_planning_lib
     name: pairs_subt_planning_lib
-    rev: ros1
+    rev: ros2
     type: git
     sparse_paths:
       -
