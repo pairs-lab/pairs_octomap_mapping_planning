@@ -1,7 +1,6 @@
 # pairs_octomap_mapping_planning
 
-**PAIRS octomap mapping & planning** metapackage / aggregator — a faithful
-rename-port of the CTU-MRS `pairs_octomap_mapping_planning`. It aggregates the
+**PAIRS octomap mapping & planning** metapackage / aggregator. It aggregates the
 PAIRS octomap server / tools / planner / subt-planning-lib packages.
 
 Component repositories are managed via `ros_packages/.gitman.yml`
